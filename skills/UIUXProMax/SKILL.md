@@ -680,3 +680,11 @@ Absorbed from `enesozturk/dimensional-drawing`, `DavidHDev/react-bits`, `magicui
    python skills/UIUXProMax/scripts/search.py "animated beam svg connector" --domain component
    ```
 
+<!-- AUTO_SYNC_SWP_CAPABILITIES_START -->
+## Auto-Synced SWP Capabilities & Use-Case Deltas (`GW-SWP-REGISTRY-UC-SYNC-01`)
+- **Control-Tower Task**: `53.ACT.668` (`10_SPECS/SPEC-PORTFOLIO-UDS.md`)
+- **Source Repositories**: `titanwings/distilly`
+- **Impact Tier**: `TIER_2` | **Mapped SWP IDs**: `SWP-DST-05, SWP-DST-17, SWP-DST-18`
+- **Adoption Rationale**: Replace destructive shutil.rmtree(dst) in install.py:78 with SWP-DST-05 9-host AtomicSkillStagingInstaller + Windows shims.
+- **Capability Requirement (`CAP-UDS-DISTILLY`)**: Enforce SWP-DST-05, SWP-DST-17, SWP-DST-18 deterministic invariants in this spoke's UCs and automated regression tests.
+<!-- AUTO_SYNC_SWP_CAPABILITIES_END -->
