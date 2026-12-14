@@ -1,0 +1,15 @@
+schema_version: 1.0.0
+project_key: UDS
+folder_name: 86_UIUX_DESIGN_STUDIO
+inherits_global: 53_PROJECT_MANAGEMENT/capability_catalog.yaml
+spc_attenuation:
+  child_lte_parent: true
+  max_risk_tier: TIER_1
+  write_scope: 86_UIUX_DESIGN_STUDIO
+local_skills: []
+cli_harnesses: []
+mcp_servers:
+- weknora-sovereign-ast
+semantic_bindings:
+  ontology_class: ONT:CLASS:pm:PortfolioProject
+  term_id: TERM:project_uds
